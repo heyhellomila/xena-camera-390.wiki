@@ -12,7 +12,7 @@ id = 1
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| | As any `user`, I want to be able to `goal`.      |  |  |
+| | As any `user`, I want to be able to achieve a `goal`.      |  |  |
 
 Tasks
 
