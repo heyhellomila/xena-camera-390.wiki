@@ -1,4 +1,4 @@
-When a feature is proposed, characteristics about it must be documented. The characteristics include the high level implementation, the allocated time, the priority, the risk and how it will serve the user.
+When a feature is proposed, characteristics about it must be documented. The characteristics include a high level implementation description, the allocated time, the priority, the risk and how it will serve the user.
 
 
 ***
