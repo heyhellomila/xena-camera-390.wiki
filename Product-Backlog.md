@@ -3,7 +3,7 @@ When a feature is proposed, characteristics about it must be documented. The cha
 
 ***
 
-## User Stories
+## Task
 1 point is ~ minutes
 
 ***
