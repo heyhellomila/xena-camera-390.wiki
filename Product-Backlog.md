@@ -1,4 +1,4 @@
-When a story is proposed, characteristics about it must be documented. The characteristics include the allocated time, the priority, the risk and how it will serve the user. If the task includes adding or modifying features, then a high level implementation description and an acceptance test must also be included.
+When a story is proposed, characteristics about it must be documented. The characteristics include description of the story, the allocated time, the priority and the risk. If the story includes adding or modifying features, then a high level implementation description, an acceptance test and brief description of how it will serve the user must also be included.
 
 
 ***
