@@ -1,4 +1,4 @@
-When a feature is proposed, characteristics about it must be documented. The characteristics include a high level implementation description, the allocated time, the priority, the risk and how it will serve the user.
+When a task is assigned, characteristics about it must be documented. The characteristics include the allocated time, the priority, the risk and how it will serve the user. If the task includes adding or modifying features, then a high level implementation description must also be included.
 
 
 ***
