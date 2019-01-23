@@ -3,7 +3,7 @@ When a feature is proposed, characteristics about it must be documented. The cha
 
 ***
 
-## Task
+## Story
 1 point is ~ minutes
 
 ***
@@ -12,7 +12,7 @@ id = 1
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| | As any `user`, I want to be able to achieve a `goal`.      |  |  |
+| |       |  |  |
 
 Tasks
 
