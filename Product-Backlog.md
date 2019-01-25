@@ -30,7 +30,7 @@ When a story is entered into the product backlog, characteristics about it must 
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Setup product backlog | Create a product backlog to keep track of stories needed to be completed.   | 10 | Low | High |
+| Setup product backlog | Create a product backlog to keep track of stories and tasks needed to be completed.   | 10 | Low | High |
 
 ***
 
