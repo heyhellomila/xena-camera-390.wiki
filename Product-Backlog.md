@@ -17,3 +17,28 @@ id = 1
 | Setup CI | Integrate CircleCI into the environment.      | 8 | Low | High |
 
 ***
+
+id = 2 
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Setup environment | Setup the environment required to run the application.      | 10 | Medium | High |
+
+***
+
+id = 4
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Setup product backlog | Create a product backlog to keep track of stories needed to be completed.   | 10 | Low | High |
+
+***
+
+id = 5
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Create class diagram. | Recover the architecture from the Simple-Camera App and create a class diagram.      | 13 | Low | High |
+
+***
+
+
