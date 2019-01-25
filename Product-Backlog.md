@@ -19,6 +19,7 @@ id = 1
 ***
 
 id = 2 
+
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Setup environment | Setup the environment required to run the application.      | 10 | Medium | High |
