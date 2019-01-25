@@ -34,7 +34,7 @@ id = 3
 
 ***
 
-id = 4 [https://github.com/milaroisin/xena-camera-390/issues/4]
+[id = 4](https://github.com/milaroisin/xena-camera-390/issues/4)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
