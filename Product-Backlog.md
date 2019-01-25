@@ -6,7 +6,7 @@ When a story is entered into the product backlog, characteristics about it must 
 ***
 
 ## Story Points
-1 point is equivalent to ~ minutes 
+1 point is equivalent to ~ minutes. The amount of time a story point is associated with is considered to be ideal.
 
 ***
 
