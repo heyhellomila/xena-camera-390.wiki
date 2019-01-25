@@ -10,7 +10,7 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
-id = 1
+[id = 1](https://github.com/milaroisin/xena-camera-390/issues/1)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -18,7 +18,7 @@ id = 1
 
 ***
 
-id = 2 
+[id = 2](https://github.com/milaroisin/xena-camera-390/issues/2)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
@@ -26,7 +26,7 @@ id = 2
 
 ***
 
-id = 3
+[id = 3](https://github.com/milaroisin/xena-camera-390/issues/3)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
