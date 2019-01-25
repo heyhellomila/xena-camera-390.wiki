@@ -38,7 +38,7 @@ id = 4
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Create class diagram. | Recover the architecture from the Simple-Camera App and create a class diagram.      | 13 | Low | High |
+| Create class diagram | Recover the architecture from the Simple-Camera App and create a class diagram.      | 13 | Low | High |
 
 ***
 
