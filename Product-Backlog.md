@@ -14,10 +14,6 @@ id = 1
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| |       |  |  |
-
-Tasks
-
-Acceptance Test 
+| Setup CI | Integrate CircleCI into the environment.      | 8 | Low | High |
 
 ***
