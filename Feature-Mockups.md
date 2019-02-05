@@ -8,3 +8,23 @@
 ### Filter Feature
 
 ![Image](https://i.imgur.com/1Q8Bfug.png)
+
+## When filter button is toggled on
+![](https://i.imgur.com/v2unn6P.png)
+
+## Displaying the three filters
+
+#### Sepia
+![](https://i.imgur.com/vxlqpMN.png)
+
+![](https://i.imgur.com/EHqLLJa.png)
+
+### Gray Scale
+![](https://i.imgur.com/qNldbWv.png)
+
+![](https://i.imgur.com/2EG3YAJ.png)
+
+### Monochrome
+![](https://i.imgur.com/9xdosRZ.png)
+
+![](https://i.imgur.com/rIhzhHC.png)
