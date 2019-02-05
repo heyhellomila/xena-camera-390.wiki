@@ -6,7 +6,5 @@
 # Sprint 2
 
 ### Filter Feature
-![image](https://user-images.githubusercontent.com/16843316/51957350-51ff9f00-2419-11e9-9aa5-dd89ddf09c70.png)
 
-With Filter Toggle Button
-![](https://i.imgur.com/1Q8Bfug.png)
+![Image](https://i.imgur.com/1Q8Bfug.png)
