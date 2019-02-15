@@ -43,7 +43,33 @@ When a story is entered into the product backlog, characteristics about it must 
 ***
 
 [id = 5](https://github.com/milaroisin/xena-camera-390/issues/5)
+
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Create Present Mockup Diagrams | As a developer, I would like a mockup of its present features.     | 1 | Medium | Low |
+
+***
+
+[id = 6](https://github.com/milaroisin/xena-camera-390/issues/6)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Filters Implementation | As a user, I would like to be able to take a picture with the option of using filters.     | 5 | Low | High |
+
+*** 
+
+[id = 7](https://github.com/milaroisin/xena-camera-390/issues/7)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Setup CircleCI test stages | As a developer, I want to make sure all tests are running properly.     | 3 | Low | High |
+
+***
+
+[id = 9]
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Create future mockup diagrams | As a user, I would want to create a mockup showing the UI for the first feature.    | 1 | Low | Medium |
+
 
