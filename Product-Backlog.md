@@ -10,6 +10,10 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
+# Milestone 1
+
+## Iteration 1
+
 [id = 1](https://github.com/milaroisin/xena-camera-390/issues/1)
 
 | Title | Story Description	| Points | Risk	| Priority           |
