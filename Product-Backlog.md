@@ -100,6 +100,27 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Integration Test | As a developer, I want to make sure integration tests are running properly.    | 8 | Low | High |
 
+*** 
+
+[id = 15](https://github.com/milaroisin/xena-camera-390/issues/15)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Mockups and Class Architecture Diagrams for Wiki| As a developer, I would like to update mockups and class architecture diagrams to reflect features implementation.    | 5 | Low | Medium |
+
+*** 
+
+[id = 22](https://github.com/milaroisin/xena-camera-390/issues/22)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Release 1 Summary | As a client, I want to be able to track the progress of the project.    | 1 | Low | High |
+
+***
+
+
+
+
 
 
 
