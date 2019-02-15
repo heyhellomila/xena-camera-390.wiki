@@ -118,6 +118,38 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
+[id = 26](https://github.com/milaroisin/xena-camera-390/pull/26)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Unit Tests for Filter Feature | As a developer, I want to make sure all unit tests are running properly.    | 3 | Low | Medium |
+
+***
+
+[id = 27](https://github.com/milaroisin/xena-camera-390/issues/27)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Set up dependencies for filters implementation | As a developer, I want to set up dependencies from the Zomato Android Filters for filters implementation.    | 7 | Medium | High |
+
+***
+
+[id = 28](https://github.com/milaroisin/xena-camera-390/issues/28)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Debugging Filters Implementation | As a developer, I want to make sure the dependencies and filters implementation are running properly on the build.    | 5 | Low | High |
+
+***
+
+[id = 29](https://github.com/milaroisin/xena-camera-390/issues/29)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Mockup of Spring 3 Features | As a developer, I would like a mockup of features for sprint 3.    | 1 | Medium | Low |
+
+
+
 
 
 
