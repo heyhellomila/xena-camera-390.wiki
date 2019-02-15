@@ -10,6 +10,7 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
+
 # Milestone 1
 
 ## Iteration 1
@@ -52,7 +53,8 @@ When a story is entered into the product backlog, characteristics about it must 
 | Create future mockup diagrams | As a user, I would want to create a mockup showing the UI for the first feature.    | 1 | Low | Medium |
 
 ***
-## Sprint 2
+
+## Iteration 2
 
 [id = 5](https://github.com/milaroisin/xena-camera-390/issues/5)
 
@@ -161,7 +163,7 @@ When a story is entered into the product backlog, characteristics about it must 
 
 # Milestone 2
 
-## Sprint 3
+## Iteration 3
 
 [id = 17](https://github.com/milaroisin/xena-camera-390/issues/17)
 
