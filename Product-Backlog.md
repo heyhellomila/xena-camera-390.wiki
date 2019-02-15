@@ -45,7 +45,6 @@ When a story is entered into the product backlog, characteristics about it must 
 | Create class diagram | Recover the architecture from the Simple-Camera App and create a class diagram.      | 10 | Low | High |
 
 ***
-
 [id = 9](https://github.com/milaroisin/xena-camera-390/issues/9)
 
 | Title | Story Description	| Points | Risk	| Priority           |
@@ -86,6 +85,21 @@ When a story is entered into the product backlog, characteristics about it must 
 | Create filter mockups | As a developer, I want to create mockups for each of the three types of filters.    | 8 | Low | High |
 
 ***
+
+[id = 12](https://github.com/milaroisin/xena-camera-390/issues/12)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Unit Tests | As a developer, I want to make sure all unit tests are running properly.    | 5 | Low | Medium |
+
+***
+
+[id = 13](https://github.com/milaroisin/xena-camera-390/issues/13)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Integration Test | As a developer, I want to make sure integration tests are running properly.    | 8 | Low | High |
+
 
 
 
