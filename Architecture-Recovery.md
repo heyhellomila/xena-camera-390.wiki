@@ -17,8 +17,8 @@ To view the most updated architecture with added features, refer to this
 
 The main changes include the addition of FilterActivity in the Activity package, and the addition of the Utils, Filter and Adapter packages.
 ![Filter Activity](https://i.gyazo.com/99387ce74c940d1c46c89da6645cbb5a.png)
-![Filter Package](https://i.gyazo.com/7629f8a98cf179ea74933712c06aaf4c.png)
-![Adapter Package](https://i.gyazo.com/9d14ddc177fc8ae325378c71a011b3b0.png)
+![Filter Package](https://i.gyazo.com/fe67c4bfdde01e94542175b93abce47b.png)
+![Adapter Package](https://i.gyazo.com/b9be3d9f8dd85d6d736c7eabeea0364d.png)
 ![Utils Package](https://i.gyazo.com/0859a46babe2f1bd1bb9cdf9a86384e2.png)
 
 ***
