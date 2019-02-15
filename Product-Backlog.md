@@ -66,7 +66,7 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
-[id = 9]
+[id = 9](https://github.com/milaroisin/xena-camera-390/issues/9)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
