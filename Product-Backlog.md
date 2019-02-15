@@ -46,6 +46,15 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
+[id = 9](https://github.com/milaroisin/xena-camera-390/issues/9)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Create future mockup diagrams | As a user, I would want to create a mockup showing the UI for the first feature.    | 1 | Low | Medium |
+
+***
+## Sprint 2
+
 [id = 5](https://github.com/milaroisin/xena-camera-390/issues/5)
 
 | Title | Story Description	| Points | Risk	| Priority           |
@@ -70,10 +79,14 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
-[id = 9](https://github.com/milaroisin/xena-camera-390/issues/9)
+[id = 11](https://github.com/milaroisin/xena-camera-390/issues/11)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Create future mockup diagrams | As a user, I would want to create a mockup showing the UI for the first feature.    | 1 | Low | Medium |
+| Create filter mockups | As a developer, I want to create mockups for each of the three types of filters.    | 8 | Low | High |
+
+***
+
+
 
 
