@@ -24,19 +24,13 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Setup environment | As a developer, I would like to be able to run the application. | 5 | Low | High |
 
-Sub-tasks:
-* [x]  Install Android Studio.
-* [x]  Install the application and run the app on both PC and phone.
-* [x]  Upgrade Kotlin version to 1.3.
-* [x]  Integrate with CircleCI.      
-
 ***
 
 [id = 3](https://github.com/milaroisin/xena-camera-390/issues/3)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Setup product backlog | Create a product backlog to keep track of stories and tasks needed to be completed.   | 10 | Low | High |
+| Setup product backlog | As a developer, I would like to set up project backlog to plan for future sprints.  | 8 | Low | High |
 
 ***
 
