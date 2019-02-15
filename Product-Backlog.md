@@ -22,7 +22,11 @@ When a story is entered into the product backlog, characteristics about it must 
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Setup environment | As a developer, I would like to be able to run the application. * [x]  Install Android Studio.* [x]  Install the application and run the app on both PC and phone.* [x]  Upgrade Kotlin version to 1.3.* [x]  Integrate with CircleCI.      | 5 | Low | High |
+| Setup environment | As a developer, I would like to be able to run the application. 
+* [x]  Install Android Studio.
+* [x]  Install the application and run the app on both PC and phone.
+* [x]  Upgrade Kotlin version to 1.3.
+* [x]  Integrate with CircleCI.      | 5 | Low | High |
 
 ***
 
