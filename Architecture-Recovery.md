@@ -12,3 +12,12 @@ To view the most updated architecture, refer to:
 ![Class Diagram](https://user-images.githubusercontent.com/15717229/51949985-d1cb4080-23fc-11e9-8754-26e756ca8c57.jpeg)
 ***
 
+## Architecture at the end of Sprint 2
+
+The main changes include the addition of FilterActivity in the Activity package, and the addition of the Utils, Filter and Adapter packages.
+![Filter Activity](https://i.gyazo.com/99387ce74c940d1c46c89da6645cbb5a.png)
+![Filter Package](https://i.gyazo.com/7629f8a98cf179ea74933712c06aaf4c.png)
+![Adapter Package](https://i.gyazo.com/9d14ddc177fc8ae325378c71a011b3b0.png)
+![Utils Package](https://i.gyazo.com/0859a46babe2f1bd1bb9cdf9a86384e2.png)
+
+
