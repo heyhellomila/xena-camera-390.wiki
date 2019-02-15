@@ -148,6 +148,22 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Mockup of Spring 3 Features | As a developer, I would like a mockup of features for sprint 3.    | 1 | Medium | Low |
 
+***
+
+[id = 29](https://github.com/milaroisin/xena-camera-390/issues/29)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Mockup of Spring 3 Features | As a developer, I would like a mockup of features for sprint 3.    | 1 | Medium | Low |
+
+***
+
+# Release 2
+
+## Sprint 3
+
+
+
 
 
 
