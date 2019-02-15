@@ -9,7 +9,8 @@ To view the most updated architecture, refer to:
 
 
 ## Initial Architecture Recovery
-![Class Diagram](https://user-images.githubusercontent.com/15717229/51949985-d1cb4080-23fc-11e9-8754-26e756ca8c57.jpeg)
+![class diagram](https://user-images.githubusercontent.com/35748873/52868259-ccfed000-3110-11e9-8c15-bbccad143ac3.png)
+
 ***
 
 ## Architecture at the end of Sprint 2
@@ -20,4 +21,5 @@ The main changes include the addition of FilterActivity in the Activity package,
 ![Adapter Package](https://i.gyazo.com/9d14ddc177fc8ae325378c71a011b3b0.png)
 ![Utils Package](https://i.gyazo.com/0859a46babe2f1bd1bb9cdf9a86384e2.png)
 
+***
 
