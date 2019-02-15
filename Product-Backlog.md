@@ -158,11 +158,43 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ***
 
-# Release 2
+
+# Milestone 2
 
 ## Sprint 3
 
+[id = 17](https://github.com/milaroisin/xena-camera-390/issues/17)
 
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Voice Activation Implementation | As a user, I would like to have voice activation for taking pictures.    | 10 | Medium | High |
+
+***
+
+[id = 30](https://github.com/milaroisin/xena-camera-390/issues/30)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Set up dependencies and integration for voice activation | As a developer, I would like to set up dependencies and integration to implement voice activation correctly.    | 5 | Medium | High |
+
+***
+
+[id = 33](https://github.com/milaroisin/xena-camera-390/issues/33)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+|Connect filters to main app | As a developer, I would like to connect filters to the main application.   | 8 | Low | High |
+
+
+
+
+## Iteration 4
+
+[id = 31](https://github.com/milaroisin/xena-camera-390/issues/31)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Connect filters to main app |As a developer, I would like to connect filters to the main application.    | 8 | Low | High |
 
 
 
