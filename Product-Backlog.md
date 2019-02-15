@@ -185,7 +185,7 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 |Connect filters to main app | As a developer, I would like to connect filters to the main application.   | 8 | Low | High |
 
-
+***
 
 
 ## Iteration 4
@@ -194,7 +194,31 @@ When a story is entered into the product backlog, characteristics about it must 
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Connect filters to main app |As a developer, I would like to connect filters to the main application.    | 8 | Low | High |
+| Release 2 Summary |As a client, I want to be able to track the progress of the project.    | 1 | Low | High |
+
+***
+
+
+# Milestone 3
+
+## Iteration 5
+
+[id = 21](https://github.com/milaroisin/xena-camera-390/issues/21)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Geotagging Implementation |As a user, I'd like to have the ability to geotag pictures.    | 10 | Medium | High |
+
+
+***
+
+## Iteration 6
+
+[id = 34](https://github.com/milaroisin/xena-camera-390/issues/34)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Release 3 Summary |* Write a summary of the third release for the client.    | 1 | Low | High |
 
 
 
