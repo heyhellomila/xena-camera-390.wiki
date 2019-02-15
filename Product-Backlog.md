@@ -38,8 +38,12 @@ When a story is entered into the product backlog, characteristics about it must 
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Create class diagram | Recover the architecture from the Simple-Camera App and create a class diagram.      | 13 | Low | High |
+| Create class diagram | Recover the architecture from the Simple-Camera App and create a class diagram.      | 10 | Low | High |
 
 ***
 
+[id = 5](https://github.com/milaroisin/xena-camera-390/issues/5)
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Create Present Mockup Diagrams | As a developer, I would like a mockup of its present features.     | 1 | Medium | Low |
 
