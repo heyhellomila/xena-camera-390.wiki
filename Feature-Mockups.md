@@ -28,3 +28,13 @@
 ![](https://i.imgur.com/9xdosRZ.png)
 
 ![](https://i.imgur.com/rIhzhHC.png)
+
+# Sprint 3
+
+### Voice Activation
+
+##Before Voice Activation is Toggled
+![](https://i.imgur.com/4rjSeZY.png)
+
+##After Voice Activation is Toggled
+![](https://i.imgur.com/7iWlade.png)
