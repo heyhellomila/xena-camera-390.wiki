@@ -33,8 +33,8 @@
 
 ### Voice Activation
 
-##Before Voice Activation is Toggled
+## Before Voice Activation is Toggled
 ![](https://i.imgur.com/4rjSeZY.png)
 
-##After Voice Activation is Toggled
+## After Voice Activation is Toggled
 ![](https://i.imgur.com/7iWlade.png)
