@@ -10,3 +10,20 @@ Filters
 
 
 Voice Activation
+
+| Test steps| Expected Results| Actual Results| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|
+| Open simpleCamera application| Opens     | ? | ? |
+| Press on voice activation detection|  Voice activation turns on    | ? | ? |
+| Say keyword     | Picture is taken | ? |
+
+Geotagging
+
+| Test steps| Expected Results| Actual Results| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|
+| Open simpleCamera application| Opens     | ? | ? |
+| Press on settings| Settings open    | ? | ? |
+| Toggle geotagging     | geotagging is on | ? |
+| Close settings    | settings closed and saved | ? |
+| Take picture    | Picture taken with geotag | ? |
+
