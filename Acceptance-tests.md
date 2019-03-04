@@ -1,4 +1,4 @@
-# Filters
+## Filters
 
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
@@ -9,7 +9,7 @@
 
 
 
-# Voice Activation
+## Voice Activation
 
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
@@ -17,7 +17,7 @@
 | Press on voice activation detection|  Voice activation turns on    | ? | ? |
 | Say keyword     | Picture is taken | ? |
 
-# Geotagging
+## Geotagging
 
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
