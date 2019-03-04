@@ -1,6 +1,7 @@
 ## Filters
 
 [id = 6](https://github.com/milaroisin/xena-camera-390/issues/6)
+
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
 | Open simpleCamera application| Opens     | ? | ? |
@@ -12,6 +13,7 @@
 
 ## Voice Activation
 [id = 17](https://github.com/milaroisin/xena-camera-390/issues/17)
+
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
 | Open simpleCamera application| Opens     | ? | ? |
@@ -20,6 +22,7 @@
 
 ## Geotagging
 [id = 21](https://github.com/milaroisin/xena-camera-390/issues/21)
+
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
 | Open simpleCamera application| Opens     | ? | ? |
