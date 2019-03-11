@@ -23,3 +23,7 @@ The main changes include the addition of FilterActivity in the Activity package,
 
 ***
 
+## Architecture at the end of Sprint 3
+
+The entirety of the changes are contained within MainActivity. The changes are highlighted below in red.
+![MainActivity](https://www.lucidchart.com/documents/edit/f3b28c1f-b6ee-4678-aed7-e659dc189193/0)
