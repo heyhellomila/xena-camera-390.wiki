@@ -1,3 +1,25 @@
+## Taking a Video
+
+| Test steps| Expected Results| Actual Results| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|
+| Open simpleCamera application| Opens     | ? | ? |
+| Press video mode| Video preview is displayed     | ? | ? |
+| Press record button to begin recording    | video recording starts | ? |
+| Press record button to end recording| video recording ends with video saved in media     | ? | ? |
+
+
+
+## Open Options
+
+| Test steps| Expected Results| Actual Results| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|
+| Open simpleCamera application| Opens     | ? | ? |
+| Press the gear icon| Options open     | ? | ? |
+| Toggle an option     | Option toggled | ? |
+| Save options| Option saved and options are closed     | ? | ? |
+
+
+
 ## Filters
 
 [id = 6](https://github.com/milaroisin/xena-camera-390/issues/6)
