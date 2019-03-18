@@ -36,4 +36,4 @@ Commits
 * Each and every single commit needs to consist of the following:
 
 Always reference the task (if a separate issue has been made) or user story being addressed (this is of the utmost importance)
-Indicated the purpose of the commit. Specifically, indicate the 'why' of what was done. Was it an addition? Was it a fix of something already present? Explain the commit based on these kinds of questions
+Indicated the purpose of the commit. Specifically, indicate the 'why' of what was done. Was it an addition? Was it a fix of something already present? Explain the commit based on these kinds of questions.
