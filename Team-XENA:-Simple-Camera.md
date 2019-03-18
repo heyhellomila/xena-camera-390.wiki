@@ -4,9 +4,7 @@ An application includes integration of three features:
 2. Voice Activation
 3. Geotagging
 
-Our Team Meeting Minutes
-
-
+Our **Team Meeting Minutes** can be obtained here.
 
 # Team Policies
 
