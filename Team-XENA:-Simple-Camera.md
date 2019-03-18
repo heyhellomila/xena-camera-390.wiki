@@ -1,4 +1,4 @@
-An application includes integration of three features:
+This application includes integration of three features:
 
 1. Filters 
 2. Voice Activation
