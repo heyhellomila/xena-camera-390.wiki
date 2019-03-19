@@ -11,7 +11,7 @@
 
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
-| Open Simple Camera application | Opens| Opens | Pass |
+| Open Simple Camera application | Opens | Opens | Pass |
 | Press video mode| Video preview is displayed | Video preview is displayed | Pass |
 | Press record button to begin recording | Video recording starts | Video recording starts | Pass |
 | Press record button to end recording| Video recording ends with video saved in media | Video recording ends with video saved in media | Pass |
@@ -33,7 +33,7 @@
 
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
-| Open Simple Camera application| Opens | Opens | Pass |
+| Open Simple Camera application | Opens | Opens | Pass |
 | Press last media | Last media opens | Last media opens | Pass |
 
 
@@ -43,7 +43,7 @@
 
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
-| Open Simple Camera application | Opens| Opens | Pass |
+| Open Simple Camera application | Opens | Opens | Pass |
 | Press shutter button | Picture taken | Picture taken | Pass |
 | Press the gear icon | Options open | Options open | Pass |
 | Open filter UI | Filter UI opens | Filter UI opens | Pass |
@@ -57,7 +57,7 @@
 
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
-| Open Simple Camera application | Opens| Opens | Pass |
+| Open Simple Camera application | Opens | Opens | Pass |
 | Press on voice activation detection |  Voice activation turns on | Voice activation turns on | Pass |
 | Say keyword | Picture is taken | Picture is taken | Pass |
 
@@ -66,7 +66,7 @@
 
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
-| Open Simple Camera application | Opens| Opens | Pass |
+| Open Simple Camera application | Opens | Opens | Pass |
 | Press on settings | Settings open | ? | ? |
 | Toggle geotagging | Geotagging is turned on | ? | ? |
 | Close settings | Settings closed and saved | ? | ? |
