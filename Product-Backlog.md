@@ -15,16 +15,25 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ## Iteration 1
 
+[id = 2](https://github.com/milaroisin/xena-camera-390/issues/2)
 
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Setup environment | As a developer, I would like to be able to run the application.     | 5 | Low | High |
 
 ## Iteration 2
-
 
 [id = 6](https://github.com/milaroisin/xena-camera-390/issues/6)
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Filters Implementation | As a user, I would like to be able to take a picture with the option of using filters.     | 5 | Low | High |
+
+[id = 22](https://github.com/milaroisin/xena-camera-390/issues/22)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Sprint 2: Release 1 Summary | As a client, I want to be able to track the progress of the project.     | 1 | Low | High |
 
 *** 
 
