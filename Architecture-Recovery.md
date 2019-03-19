@@ -36,5 +36,5 @@ Following major refactoring for filters, the entire previously built architectur
 
 ![activities/EffectsFilterActivity](https://user-images.githubusercontent.com/14866536/54622790-97ffd900-4a40-11e9-861d-5faa635f0724.jpeg)
 
-- Add GLToolbox Class Diagram
+- <span style="background-color: #FFFF00">Add GLToolbox Class Diagram</span>
 - Add Texture Renderer Class Diagram
