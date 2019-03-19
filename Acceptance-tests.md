@@ -55,9 +55,9 @@
 
 | Test steps| Expected Results| Actual Results| Status|
 |:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Press on voice activation detection|  Voice activation turns on    | ? | ? |
-| Say keyword     | Picture is taken | ? |
+| Open simpleCamera application| Opens     | Opens | Pass |
+| Press on voice activation detection|  Voice activation turns on    | Voice activation turns on | Pass |
+| Say keyword     | Picture is taken | Picture is taken | Pass |
 
 ## Geotagging
 [id = 21](https://github.com/milaroisin/xena-camera-390/issues/21)
