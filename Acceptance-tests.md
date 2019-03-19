@@ -1,3 +1,11 @@
+## Taking a picture
+
+| Test steps| Expected Results| Actual Results| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|
+| Open simpleCamera application| Opens     | ? | ? |
+| Press shutter button| Picture taken     | ? | ? |
+
+
 ## Taking a Video
 
 | Test steps| Expected Results| Actual Results| Status|
@@ -18,6 +26,14 @@
 | Toggle an option     | Option toggled | ? |
 | Save options| Option saved and options are closed     | ? | ? |
 
+
+
+## Open last media
+
+| Test steps| Expected Results| Actual Results| Status|
+|:----------------:	|-----------------------|------------------------------|------------------|
+| Open simpleCamera application| Opens     | ? | ? |
+| Press last media     | last media opens | ? |
 
 
 ## Filters
