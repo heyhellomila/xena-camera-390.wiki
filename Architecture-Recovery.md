@@ -36,6 +36,6 @@ Following major refactoring for filters, the entire previously built architectur
 
 ![activities/EffectsFilterActivity](https://user-images.githubusercontent.com/14866536/54622790-97ffd900-4a40-11e9-861d-5faa635f0724.jpeg)
 
-![Helpers/GLToolbox](https://i.gyazo.com/17791505125144a2282a23e324058428.png)
+![Helpers/GLToolbox](https://i.gyazo.com/b136b623ce90fcd03e4d4a1298d0f102.png)
 
 ![Helpers/TextureRenderer](https://i.gyazo.com/17791505125144a2282a23e324058428.png)
