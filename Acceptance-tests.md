@@ -67,7 +67,7 @@
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
 | Open Simple Camera application | Opens | Opens | Pass |
-| Press on settings | Settings open | ? | ? |
+| Press on settings | Settings open | Settings open | Pass |
 | Toggle geotagging | Geotagging is turned on | ? | ? |
 | Close settings | Settings closed and saved | ? | ? |
 | Take picture | Picture taken with geotag applied to it | ? | ? |
