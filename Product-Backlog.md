@@ -44,6 +44,17 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ## Iteration 4
 
+[id = 37](https://github.com/milaroisin/xena-camera-390/issues/37)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Sprint 4: Testing | As a developer, I would like to perform tests to ensure that my feature is working correctly.    | 21 | Low | High |
+
+[id = 31](https://github.com/milaroisin/xena-camera-390/issues/31)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Sprint 4: Release 2 Summary | As a client, I want to be able to track the progress of the project.    | 8 | Low | High |
 
 # Milestone 3
 
