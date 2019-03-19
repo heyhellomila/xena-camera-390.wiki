@@ -1,72 +1,74 @@
 ## Taking a picture
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Press shutter button| Picture taken     | ? | ? |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens | Opens | Pass |
+| Press shutter button | Picture taken | Picture taken | Pass |
 
 
 
-## Taking a Video
+## Taking a video
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Press video mode| Video preview is displayed     | ? | ? |
-| Press record button to begin recording    | video recording starts | ? |
-| Press record button to end recording| video recording ends with video saved in media     | ? | ? |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens| Opens | Pass |
+| Press video mode| Video preview is displayed | Video preview is displayed | Pass |
+| Press record button to begin recording | Video recording starts | Video recording starts | Pass |
+| Press record button to end recording| Video recording ends with video saved in media | Video recording ends with video saved in media | Pass |
 
 
 
-## Open Options
+## Open options
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Press the gear icon| Options open     | ? | ? |
-| Toggle an option     | Option toggled | ? |
-| Save options| Option saved and options are closed     | ? | ? |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens | Opens | Pass |
+| Press the gear icon | Options open | Options open | Pass |
+| Toggle an option | Option toggled | Option toggled | Pass |
+| Save options | Option saved and options are closed | Option saved and options are closed | Pass |
 
 
 
 ## Open last media
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Press last media     | last media opens | ? |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application| Opens | Opens | Pass |
+| Press last media | Last media opens | Last media opens | Pass |
 
 
 ## Filters
 
 [id = 6](https://github.com/milaroisin/xena-camera-390/issues/6)
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Take a picture| Filter UI opens     | ? | ? |
-| Select a filter| Preview of original picture with filter     | ? | ? |
-| Save Picture| Filter UI closes and application returns to camera preview with picture saved     | ? | ? |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens| Opens | Pass |
+| Press shutter button | Picture taken | Picture taken | Pass |
+| Press the gear icon | Options open | Options open | Pass |
+| Open filter UI | Filter UI opens | Filter UI opens | Pass |
+| Select a filter | Preview of original picture with filter | Sample picture in place to apply filters instead of original picture | Fail |
+| Save picture | Filter UI closes and application returns to camera preview with picture saved | Able to return to camera preview using the phone's physical back button, but picture is not saved due to the fact that a sample picture was used and not an actual one | Fail |
 
 
 
-## Voice Activation
+## Voice activation
 [id = 17](https://github.com/milaroisin/xena-camera-390/issues/17)
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | Opens | Pass |
-| Press on voice activation detection|  Voice activation turns on    | Voice activation turns on | Pass |
-| Say keyword     | Picture is taken | Picture is taken | Pass |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens| Opens | Pass |
+| Press on voice activation detection |  Voice activation turns on | Voice activation turns on | Pass |
+| Say keyword | Picture is taken | Picture is taken | Pass |
 
 ## Geotagging
 [id = 21](https://github.com/milaroisin/xena-camera-390/issues/21)
 
-| Test steps| Expected Results| Actual Results| Status|
-|:----------------:	|-----------------------|------------------------------|------------------|
-| Open simpleCamera application| Opens     | ? | ? |
-| Press on settings| Settings open    | ? | ? |
-| Toggle geotagging     | geotagging is on | ? |
-| Close settings    | settings closed and saved | ? |
-| Take picture    | Picture taken with geotag | ? |
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens| Opens | Pass |
+| Press on settings | Settings open | ? | ? |
+| Toggle geotagging | Geotagging is turned on | ? | ? |
+| Close settings | Settings closed and saved | ? | ? |
+| Take picture | Picture taken with geotag applied to it | ? | ? |
 
