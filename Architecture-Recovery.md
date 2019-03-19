@@ -27,3 +27,10 @@ The main changes include the addition of FilterActivity in the Activity package,
 
 The entirety of the changes are contained within MainActivity. The changes are highlighted below in red.
 ![MainActivity-VoiceActivationUpdates](https://user-images.githubusercontent.com/14866536/54163829-af333b00-4430-11e9-9999-268a029b75f4.jpeg)
+
+Following major refactoring for filters, the entire previously built architecture was deleted. The new architecture includes the following three classes.
+
+![activities/EffectsFilterActivity](https://user-images.githubusercontent.com/14866536/54622790-97ffd900-4a40-11e9-861d-5faa635f0724.jpeg)
+
+- Add GLToolbox Class Diagram
+- Add Texture Renderer Class Diagram
