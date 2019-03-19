@@ -38,3 +38,13 @@
 
 ## After Voice Activation is Toggled
 ![](https://i.imgur.com/7iWlade.png)
+
+# Sprint 4
+
+### Geo Tagging
+
+## Before GeoTagging is Toggled
+![](https://i.imgur.com/3DS0nas.png)
+
+## After GeoTagging is Toggled
+![](https://i.imgur.com/exye0kG.png)
