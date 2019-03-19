@@ -6,6 +6,7 @@
 | Press shutter button| Picture taken     | ? | ? |
 
 
+
 ## Taking a Video
 
 | Test steps| Expected Results| Actual Results| Status|
