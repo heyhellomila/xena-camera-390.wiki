@@ -80,6 +80,12 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ## Iteration 6
 
+[id = 44](https://github.com/milaroisin/xena-camera-390/issues/44)
+
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Sprint 6: Testing | As a developer, I would like to perform tests to ensure that my feature is working correctly.     | 10 | Low | High |
+
 [id = 34](https://github.com/milaroisin/xena-camera-390/issues/34)
 
 | Title | Story Description	| Points | Risk	| Priority           |
