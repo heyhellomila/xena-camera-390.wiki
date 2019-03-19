@@ -11,7 +11,7 @@ When a story is entered into the product backlog, characteristics about it must 
 ***
 
 
-# Milestone 1
+# Release 1
 
 ## Iteration 1
 
@@ -38,7 +38,7 @@ When a story is entered into the product backlog, characteristics about it must 
 *** 
 
 
-# Milestone 2
+# Release 2
 
 ## Iteration 3
 
@@ -65,7 +65,7 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Sprint 4: Release 2 Summary | As a client, I want to be able to track the progress of the project.    | 8 | Low | High |
 
-# Milestone 3
+# Release 3
 
 ## Iteration 5
 
