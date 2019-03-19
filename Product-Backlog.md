@@ -84,7 +84,7 @@ When a story is entered into the product backlog, characteristics about it must 
 
 | Title | Story Description	| Points | Risk	| Priority           |
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
-| Sprint 6: Release 3 Summary | As a client, I want to be able to track the progress of the project.     | 1 | Low | High |
+| Sprint 6: Release 3 Summary | As a client, I want to be able to track the progress of the project.     | 3 | Low | High |
 
 
 
