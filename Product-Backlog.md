@@ -11,7 +11,7 @@ When a story is entered into the product backlog, characteristics about it must 
 ***
 
 
-# Release 1
+# Release 1: Filter Implementation
 
 ## Iteration 1
 
@@ -21,7 +21,7 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Setup environment | As a developer, I would like to be able to run the application.     | 5 | Low | High |
 
-## Iteration 2
+## Iteration 2:
 
 [id = 6](https://github.com/milaroisin/xena-camera-390/issues/6)
 
@@ -38,7 +38,7 @@ When a story is entered into the product backlog, characteristics about it must 
 *** 
 
 
-# Release 2
+# Release 2: Voice Activation
 
 ## Iteration 3
 
@@ -65,7 +65,7 @@ When a story is entered into the product backlog, characteristics about it must 
 |:----------------:	|-----------------------|------------------------------|------------------|--------|
 | Sprint 4: Release 2 Summary | As a client, I want to be able to track the progress of the project.    | 8 | Low | High |
 
-# Release 3
+# Release 3: Geotagging
 
 ## Iteration 5
 
