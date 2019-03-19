@@ -80,7 +80,11 @@ When a story is entered into the product backlog, characteristics about it must 
 
 ## Iteration 6
 
+[id = 34](https://github.com/milaroisin/xena-camera-390/issues/34)
 
+| Title | Story Description	| Points | Risk	| Priority           |
+|:----------------:	|-----------------------|------------------------------|------------------|--------|
+| Sprint 6: Release 3 Summary | As a client, I want to be able to track the progress of the project.     | 1 | Low | High |
 
 
 
