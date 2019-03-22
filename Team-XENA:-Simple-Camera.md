@@ -10,7 +10,7 @@ Our **Team Meeting Minutes** can be obtained here.
 
 Note that the team policies are modified to our application and the template was obtained from [here](https://github.com/amawai/android-wikipedia-390/wiki/Coding-Conventions-and-Team-Policies).
 
-The following policies will indicate the minimum requirements and expectations that are to be followed for project management and planning purposes. If these are not met, they will either be edited by monitors (team leader: **@milaroisin** and **@PinMeister**) or indicated as lacking wherever appropriate.
+The following policies will indicate the minimum requirements and expectations that are to be followed for project management and planning purposes. If these are not met, they will either be edited by team leader: **@milaroisin** or indicated as lacking wherever appropriate.
 
 ## Pull Requests
 
