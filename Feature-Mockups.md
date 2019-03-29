@@ -54,6 +54,6 @@
 ### QR Scanner
 
 ## Before QRScanner is Toggled
-![](https://imgur.com/a/JQUuCrk)
+![](https://imgur.com/4ZLuw31.png)
 
 ## After QRScanner is Toggled
