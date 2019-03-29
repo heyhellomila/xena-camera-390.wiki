@@ -57,3 +57,4 @@
 ![](https://imgur.com/4ZLuw31.png)
 
 ## After QRScanner is Toggled
+![](https://imgur.com/ZK0KgJ5.png)
