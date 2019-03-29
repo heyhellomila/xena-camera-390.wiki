@@ -48,3 +48,11 @@
 
 ## After GeoTagging is Toggled
 ![](https://i.imgur.com/exye0kG.png)
+
+# Sprint 5
+
+### QR Scanner
+
+## Before QRScanner is Toggled
+
+## After QRScanner is Toggled
