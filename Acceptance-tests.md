@@ -72,3 +72,11 @@
 | Close settings | Settings closed and saved | ? | ? |
 | Take picture | Picture taken with geotag applied to it | ? | ? |
 
+## QR Scanner
+[id = 67](https://github.com/milaroisin/xena-camera-390/issues/67)
+
+| Test Steps | Expected Results | Actual Results | Status |
+|:----------------:|-----------------------|------------------------------|------------------|
+| Open Simple Camera application | Opens | Opens | Pass |
+
+
