@@ -7,7 +7,7 @@ This application includes integration of three features:
 
 ***We implemented an extra bonus feature: QR Scanner.
 
-Our **Team Meeting Minutes** can be obtained here.
+Our **Team Meeting Minutes** can be obtained [here](https://docs.google.com/document/d/1GS9y5hCvyacxLEqJat2cVkKM2N_dXGsDzAXZy5a1Ujo/edit?usp=sharing).
 
 # Team Policies
 
