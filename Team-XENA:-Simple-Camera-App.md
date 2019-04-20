@@ -3,9 +3,9 @@ This application includes integration of three features:
 1. Filters 
 2. Voice Activation
 3. Geotagging
-*4. QR Scanner
+4. QR Scanner*
 
-*We implemented an extra bonus feature: QR Scanner.
+***We implemented an extra bonus feature: QR Scanner.
 
 Our **Team Meeting Minutes** can be obtained here.
 
