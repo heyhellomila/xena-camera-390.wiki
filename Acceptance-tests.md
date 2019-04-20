@@ -68,9 +68,9 @@
 |:----------------:|-----------------------|------------------------------|------------------|
 | Open Simple Camera application | Opens | Opens | Pass |
 | Press on settings | Settings open | Settings open | Pass |
-| Toggle geotagging | Geotagging is turned on | ? | ? |
-| Close settings | Settings closed and saved | ? | ? |
-| Take picture | Picture taken with geotag applied to it | ? | ? |
+| Toggle geotagging | Geotagging is turned on | Geotagging turns on | Pass |
+| Close settings | Settings closed and saved | Settings closed and saved previous state | Pass |
+| Take picture | Picture taken with geotag applied to it | Picture submenu prompts global map to pin geotah location | Pass |
 
 ## QR Scanner
 [id = 67](https://github.com/milaroisin/xena-camera-390/issues/67)
@@ -78,5 +78,6 @@
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
 | Open Simple Camera application | Opens | Opens | Pass |
+| 
 
 
