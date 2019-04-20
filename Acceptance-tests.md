@@ -69,8 +69,8 @@
 | Open Simple Camera application | Opens | Opens | Pass |
 | Press on settings | Settings open | Settings open | Pass |
 | Toggle geotagging | Geotagging is turned on | Geotagging turns on | Pass |
-| Close settings | Settings closed and saved | Settings closed and saved previous state | Pass |
-| Take picture | Picture taken with geotag applied to it | Picture submenu prompts global map to pin geotah location | Pass |
+| Close settings | Settings closed and saved | Settings closed and saved previous state (both online and offline) | Pass |
+| Take picture | Picture taken with geotag applied to it | Picture submenu prompts global map to pin geotag location (both online and offline) | Pass |
 
 ## QR Scanner
 [id = 67](https://github.com/milaroisin/xena-camera-390/issues/67)
