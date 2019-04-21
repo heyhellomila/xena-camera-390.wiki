@@ -12,3 +12,12 @@ The following screenshot shows where the users are engaged the most.
 
 The following screenshot shows how stable our app is.
 ![](https://i.imgur.com/4jdbHQe.png)
+
+The following screenshot shows how users are adopting the new releases.
+![](https://i.imgur.com/1ph57Nb.png
+
+The following screenshot shows how well we retain our users.
+![](https://i.imgur.com/md4upIx.png)
+
+The following screenshot shows where our user are located.
+![](https://i.imgur.com/vL5gDE8.png)
