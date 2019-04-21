@@ -82,6 +82,7 @@
 | Rectangle viewfinder UI opens | Opens | Opens | Pass|
 | Phone Number QR recognition | Shows stored phone number | Shows stored phone number | Pass |
 | Embedded email address | Displays embedded email address | Displays embedded email address | Pass |
+| YouTube Link QR Recognition | Shows YouTube URL Address | Shows YouTube URL Address | Pass |
 
 
 
