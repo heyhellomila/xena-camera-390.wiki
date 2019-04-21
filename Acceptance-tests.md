@@ -78,6 +78,10 @@
 | Test Steps | Expected Results | Actual Results | Status |
 |:----------------:|-----------------------|------------------------------|------------------|
 | Open Simple Camera application | Opens | Opens | Pass |
-| 
+| Select QR icon | Opens | Opens | Pass |
+| Rectangle viewfinder UI opens | Opens | Opens | Pass|
+| Phone Number QR recognition | Shows stored phone number | Shows stored phone number | Pass |
+| Embedded email address | Displays embedded email address | Displays embedded email address | Pass |
+
 
 
