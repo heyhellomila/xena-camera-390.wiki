@@ -21,3 +21,9 @@ The following screenshot shows how well we retain our users.
 
 The following screenshot shows where our user are located.
 ![](https://i.imgur.com/vL5gDE8.png)
+
+The following screenshot shows where our app had some slow rendering.
+![](https://i.imgur.com/0xUwOKq.png)
+
+The following screenshot shows the average time for the app starting up.
+![](https://i.imgur.com/W4LF48w.png)
