@@ -14,7 +14,7 @@ The following screenshot shows how stable our app is.
 ![](https://i.imgur.com/4jdbHQe.png)
 
 The following screenshot shows how users are adopting the new releases.
-![](https://i.imgur.com/1ph57Nb.png
+![](https://i.imgur.com/1ph57Nb.png)
 
 The following screenshot shows how well we retain our users.
 ![](https://i.imgur.com/md4upIx.png)
