@@ -27,3 +27,6 @@ The following screenshot shows where our app had some slow rendering.
 
 The following screenshot shows the average time for the app starting up.
 ![](https://i.imgur.com/W4LF48w.png)
+
+The following screenshot shows the user events.
+![](https://i.imgur.com/wVnWaSk.png)
